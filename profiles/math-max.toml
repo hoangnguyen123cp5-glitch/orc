@@ -1,0 +1,13 @@
+# Tài liệu scan có công thức, đọc bằng Claude qua Claude Code (`claude -p`), tính vào gói
+# Claude Max / Pro đang đăng nhập, không cần API key. Ảnh trang được gửi lên Anthropic.
+[ocr]
+engine = "claude-code"
+mode = "force"
+lang = "vie+eng"                # vie | eng | vie+eng
+dpi = 300                       # tự giới hạn ở cạnh dài 2576 px
+vision_model = "claude-opus-5-5"
+vision_effort = "medium"
+claude_cli = ""                 # để trống: tự tìm `claude` trong PATH hoặc bản đi kèm extension VS Code
+
+[export]
+formats = ["md", "json"]

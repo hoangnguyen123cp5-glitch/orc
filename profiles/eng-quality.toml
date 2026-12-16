@@ -1,0 +1,14 @@
+# Sách scan tiếng Anh, không có công thức (Tesseract, chạy trên máy)
+[ocr]
+mode = "auto"
+lang = "eng"
+dpi = 300
+models = "tessdata"
+
+[cleanup]
+strip_headers = true
+fix_spacing = false    # chỉ dành cho lỗi dính chữ tiếng Việt
+join_lines = true
+
+[export]
+formats = ["txt", "md", "json"]

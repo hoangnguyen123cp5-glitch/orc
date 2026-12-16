@@ -1,0 +1,13 @@
+# Công cụ nặng (Python portable, Tesseract data, model ONNX, Ollama) - ~680 MB, tải riêng
+tools/
+
+# Kết quả OCR: chứa nội dung tài liệu, không đưa lên git
+jobs/
+jobs-*/
+
+# File build ra từ build.cmd
+OCR-PDF.exe
+*.pdb
+
+__pycache__/
+*.pyc

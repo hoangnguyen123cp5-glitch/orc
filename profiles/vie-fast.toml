@@ -1,0 +1,14 @@
+# Sách scan tiếng Việt, chạy nhanh để xem thử
+[ocr]
+mode = "auto"
+lang = "vie"
+dpi = 200
+models = "tessdata-fast"
+
+[cleanup]
+strip_headers = true
+fix_spacing = true
+join_lines = true
+
+[export]
+formats = ["txt", "md", "json"]

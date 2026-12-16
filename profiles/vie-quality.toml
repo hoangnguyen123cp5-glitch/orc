@@ -1,0 +1,19 @@
+# Sách scan tiếng Việt, chất lượng cao (mặc định)
+[ocr]
+mode = "auto"          # auto: dùng lớp chữ có sẵn nếu có | force: luôn OCR lại | text-only: không OCR
+lang = "vie"           # vd. "vie+eng" cho sách có nhiều thuật ngữ tiếng Anh
+dpi = 300
+models = "tessdata"    # tools\tessdata (model "best")
+
+[cleanup]
+strip_headers = true   # bỏ số trang và tiêu đề/chân trang lặp lại
+fix_spacing = true     # tách chữ dính do Tesseract: "cổđại" -> "cổ đại"
+join_lines = true      # nối các dòng bị ngắt thành đoạn văn
+
+[llm]
+enabled = false
+endpoint = "http://127.0.0.1:11434/v1/chat/completions"
+model = ""
+
+[export]
+formats = ["txt", "md", "json"]

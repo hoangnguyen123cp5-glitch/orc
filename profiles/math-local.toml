@@ -1,0 +1,15 @@
+# Tài liệu scan có công thức, chạy hoàn toàn trên máy (không cần mạng / API key):
+# Pix2Text MFD 1.5 tìm công thức, Pix2Text MFR 1.5 đọc ra LaTeX, Tesseract đọc phần chữ.
+[ocr]
+engine = "math"
+mode = "force"          # luôn đọc từ ảnh trang
+lang = "vie"            # vie | eng | vie+eng (vie+eng chậm hơn khoảng gấp đôi)
+dpi = 300
+
+[cleanup]
+strip_headers = true
+fix_spacing = true      # tách chữ dính tiếng Việt; không ảnh hưởng chữ tiếng Anh
+join_lines = true
+
+[export]
+formats = ["md", "json"]
